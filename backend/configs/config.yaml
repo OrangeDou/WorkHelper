@@ -1,0 +1,32 @@
+server:
+  port: 8080
+  mode: debug  # debug, release, test
+
+database:
+  host: localhost
+  port: 3306
+  user: root
+  password: wenqiang
+  dbname: workhelper
+  charset: utf8mb4
+  parse_time: true
+  loc: Asia/Shanghai
+
+cors:
+  enabled: true
+  origins:
+    - http://localhost:5173
+    - http://localhost:3000
+
+ai:
+  enabled: false  # 暂不启用
+  provider: placeholder
+  api_key: ""
+  model: ""
+
+reminder:
+  daily_plan_time: "09:00"
+  daily_checkin_time: "18:00"
+  weekly_plan_time: "09:30"
+  weekly_report_day: 1  # Monday
+  weekly_report_time: "10:00"
